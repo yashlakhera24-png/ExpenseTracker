@@ -1,0 +1,32 @@
+Example terminal session (sample values):
+
+Welcome to the Expense Tracker!
+
+========== EXPENSE TRACKER ==========
+1. Add Expense
+2. List All Expenses
+3. Category Totals
+4. Overall Total
+5. Exit
+Choose an option (1-5): 1
+Amount: 250
+Category (e.g., Food, Travel, Bills): Food
+Description: Lunch
+Expense added successfully!
+
+Choose an option (1-5): 1
+Amount: 120
+Category (e.g., Food, Travel, Bills): Travel
+Description: Bus fare
+Expense added successfully!
+
+Choose an option (1-5): 3
+--- Category Totals ---
+Food: Rs. 250.00
+Travel: Rs. 120.00
+
+Choose an option (1-5): 4
+Overall expense total: Rs. 370.00
+
+Choose an option (1-5): 5
+Thank you for using Expense Tracker. Goodbye!
